@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Sanskruti ❤️</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+font-family:Arial;
+text-align:center;
+color:white;
+}
+
+.container{
+background:rgba(0,0,0,0.4);
+padding:40px;
+border-radius:20px;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:30px;
+margin:10px;
+cursor:pointer;
+}
+
+#yes{background:#00ff95;}
+#no{background:#ff4d4d;position:absolute;}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Sanskruti ❤️</h1>
+<p>You make my world beautiful.</p>
+<p>Will you be my girlfriend?</p>
+<h3>– Siddhesh</h3>
+
+<button id="yes" onclick="yes()">Yes ❤️</button>
+<button id="no" onmouseover="move()">No 😅</button>
+
+</div>
+
+<script>
+
+function yes(){
+document.body.innerHTML="<h1>Sanskruti ❤️ You made Siddhesh the happiest person alive 💖</h1>";
+}
+
+function move(){
+let x=Math.random()*window.innerWidth;
+let y=Math.random()*window.innerHeight;
+
+let btn=document.getElementById("no");
+
+btn.style.left=x+"px";
+btn.style.top=y+"px";
+}
+
+</script>
+
+</body>
+</html>
